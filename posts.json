@@ -1,0 +1,40 @@
+[
+{
+"id": 1,
+"author": "louella",
+"avatar": "https://picsum.photos/40?random=1",
+"image": "https://picsum.photos/600/600?random=11",
+"caption": "Weekend vibes ☀️ new linen dress now in store.",
+"likes": 128,
+"comments": [
+{ "user": "casey", "text": "Love this color!" },
+{ "user": "damyan", "text": "Where's this from?" }
+],
+"tags": ["#linen", "#newarrivals"],
+"date": "2025-10-20"
+},
+{
+"id": 2,
+"author": "casey",
+"avatar": "https://picsum.photos/40?random=2",
+"image": "https://picsum.photos/600/600?random=12",
+"caption": "Tiny details make big statements ✨ handcrafted necklace.",
+"likes": 84,
+"comments": [
+{ "user": "louella", "text": "Obsessed!" }
+],
+"tags": ["#handmade", "#accessories"],
+"date": "2025-10-22"
+},
+{
+"id": 3,
+"author": "damyan",
+"avatar": "https://picsum.photos/40?random=3",
+"image": "https://picsum.photos/600/600?random=13",
+"caption": "New runners — street tested. 🔥",
+"likes": 240,
+"comments": [],
+"tags": ["#sneakers", "#shoes"],
+"date": "2025-10-25"
+}
+]
